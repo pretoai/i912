@@ -1,4 +1,4 @@
-name: i22926-aws-ref-brute
+name: i22926-aws-ref-brute2
 on: [push, workflow_dispatch]
 permissions: {id-token: write, contents: read}
 jobs:
